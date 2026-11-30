@@ -1,0 +1,10 @@
+{
+  "name": "agent-powerups",
+  "description": "Core skills, review sub-agents and safety hooks for any stack.",
+  "version": "1.0.0",
+  "author": { "name": "quantum-shubham", "url": "https://github.com/quantum-shubham" },
+  "license": "MIT",
+  "homepage": "https://github.com/quantum-shubham/agent-powerups",
+  "repository": "https://github.com/quantum-shubham/agent-powerups",
+  "keywords": ["skills", "agents", "hooks", "debugging", "code-review", "tdd", "codex", "opencode", "antigravity"]
+}

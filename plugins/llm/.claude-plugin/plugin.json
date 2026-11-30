@@ -1,0 +1,10 @@
+{
+  "name": "agent-powerups-llm",
+  "description": "Skills and sub-agents for building, evaluating and running LLM applications and AI agents.",
+  "version": "1.0.0",
+  "author": { "name": "quantum-shubham", "url": "https://github.com/quantum-shubham" },
+  "license": "MIT",
+  "homepage": "https://github.com/quantum-shubham/agent-powerups",
+  "repository": "https://github.com/quantum-shubham/agent-powerups",
+  "keywords": ["llm", "rag", "agents", "evals", "prompt-engineering", "cost"]
+}

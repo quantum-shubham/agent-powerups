@@ -1,0 +1,19 @@
+{
+  "name": "agent-powerups",
+  "owner": { "name": "quantum-shubham" },
+  "metadata": {
+    "description": "Original, portable skills, sub-agents and safety hooks for coding agents: Claude Code, Codex, Antigravity and OpenCode."
+  },
+  "plugins": [
+    {
+      "name": "agent-powerups",
+      "source": "./plugins/core",
+      "description": "Core pack for any stack: brainstorm, interrogate, spec, slice, debug, test-first, deep-review, research, cross-model checks, safe iteration loops and working safety hooks."
+    },
+    {
+      "name": "agent-powerups-llm",
+      "source": "./plugins/llm",
+      "description": "LLM engineering pack: agent design, LLM coding standards, cost audits, log analysis, RAG tuning, prompt tuning and agent evaluation."
+    }
+  ]
+}
