@@ -105,3 +105,10 @@ Append new entries. Never rewrite old ones; mark them `reversed by D-NNN`.
   - **CI:** the matrix runs Python 3.9, 3.14 and 3.15 on all three operating systems, with warnings treated as errors.
 - **Evidence**: The guard self-test covers these cases with a real temporary git repo. Every check passes on Python 3.9.6, 3.14.6, 3.15.2 and 3.16.0a2 with `-W error`. Installer round trips ran in a throwaway HOME.
 - **Where in code**: `guard.py` (`git_sub`, `git_danger`, `find_secret`), `install.py` (`guard_command`, `merge_hooks`, `unmerge_hooks`).
+
+## D-009 [2026-11-30] – CI: drop Python 3.9 on Ubuntu; move to Node 24 actions
+- **Status**: live
+- **Problem / trigger**: The first CI run on GitHub failed one job of nine: `ubuntu-latest` is now Ubuntu 26.04, which has no Python 3.9 build ("The version '3.9' with architecture 'x64' was not found for Ubuntu 26.04"). GitHub also warned that `actions/checkout@v4` and `actions/setup-python@v5` target the deprecated Node.js 20.
+- **Chosen and why**: Exclude only Ubuntu + 3.9. Python 3.9 stays covered on macOS, where it ships as the system Python, and on Windows. Move to `actions/checkout@v5` and `actions/setup-python@v6` (Node 24).
+- **Evidence**: In that first run, all of our own checks passed on the 8 remaining combinations, including the first-ever Windows run.
+- **Where in code**: `.github/workflows/ci.yml`.
